@@ -1,0 +1,38 @@
+server:
+  host: 127.0.0.1
+  port: 8000
+
+model:
+  models_dir: ./models
+  auto_download_on_startup: false
+  auto_load_after_download: true
+  max_model_size_gb: 7.0
+  ram_fraction_for_model: 0.45
+  search_terms:
+    - qwen2.5 instruct gguf
+    - llama 3.1 instruct gguf
+    - mistral instruct gguf
+  prefer_instruct: true
+  preferred_quants:
+    - q4_k_m
+    - q5_k_m
+    - q4_0
+    - q8_0
+
+runtime:
+  n_ctx: 4096
+  n_threads: 0
+  n_gpu_layers: 0
+  temperature: 0.7
+  top_p: 0.95
+  max_tokens: 512
+
+context:
+  strategy: messages
+  max_messages: 16
+  token_budget: 3072
+  preserve_system_prompt: true
+
+persistence:
+  enabled: true
+  state_file: ./state/runtime_state.json

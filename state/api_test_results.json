@@ -1,0 +1,110 @@
+{
+  "health": {
+    "status": "ok",
+    "model_loaded": true,
+    "config_path": "config.yaml",
+    "host_ram_gb": 255.72
+  },
+  "current_model": {
+    "model": {
+      "repo_id": "unsloth/Kimi-K2-Instruct-GGUF",
+      "filename": "UD-IQ1_S/Kimi-K2-Instruct-UD-IQ1_S-00001-of-00006.gguf",
+      "local_path": "c:\\projects\\localLLM\\models\\unsloth--Kimi-K2-Instruct-GGUF\\UD-IQ1_S\\Kimi-K2-Instruct-UD-IQ1_S-00001-of-00006.gguf",
+      "n_ctx": 131072,
+      "n_threads": 20,
+      "n_gpu_layers": 0
+    }
+  },
+  "results": [
+    {
+      "idx": 1,
+      "ok": true,
+      "latency_ms": 2333,
+      "used_messages": 1,
+      "model": "unsloth/Kimi-K2-Instruct-GGUF",
+      "prompt": "Say hello in one short sentence.",
+      "reply_preview": "Hello!"
+    },
+    {
+      "idx": 2,
+      "ok": true,
+      "latency_ms": 25541,
+      "used_messages": 1,
+      "model": "unsloth/Kimi-K2-Instruct-GGUF",
+      "prompt": "Summarize the benefits of local LLMs in 3 bullet points.",
+      "reply_preview": "- **Privacy & Compliance**: Data never leaves your device, eliminating cloud-based leaks and simplifying GDPR/HIPAA adherence.  \n- **Cost Predictability**: One-time setup + local hardware = no per-token fees, ideal for high-volume or sensitive workloads.  \n- **Offline Reliability**: Zero dependency on external APIs—works during outages, in remote areas, or in air-gapped environments."
+    },
+    {
+      "idx": 3,
+      "ok": true,
+      "latency_ms": 3418,
+      "used_messages": 1,
+      "model": "unsloth/Kimi-K2-Instruct-GGUF",
+      "prompt": "What is 27*14? Return just the number.",
+      "reply_preview": "378"
+    },
+    {
+      "idx": 4,
+      "ok": true,
+      "latency_ms": 7375,
+      "used_messages": 1,
+      "model": "unsloth/Kimi-K2-Instruct-GGUF",
+      "prompt": "Write a haiku about debugging.",
+      "reply_preview": "Silent breakpoint—  \na rogue semicolon hides,  \nlogic wakes at dawn."
+    },
+    {
+      "idx": 5,
+      "ok": true,
+      "latency_ms": 31995,
+      "used_messages": 1,
+      "model": "unsloth/Kimi-K2-Instruct-GGUF",
+      "prompt": "Give 5 Python standard library modules useful for scripting.",
+      "reply_preview": "Here are five handy standard-library modules you often reach for when writing quick command-line scripts:\n\n1. `argparse` – declarative command-line argument parsing  \n2. `pathlib` – object-oriented filesystem paths and file operations  \n3. `subprocess` – spawn new processes, capture their output, and chain shell-like pipelines  \n4. `shutil` – high-level file operations (copy, move, archive, etc.)  ...[truncated]"
+    },
+    {
+      "idx": 6,
+      "ok": true,
+      "latency_ms": 17487,
+      "used_messages": 1,
+      "model": "unsloth/Kimi-K2-Instruct-GGUF",
+      "prompt": "Explain the difference between list and tuple in Python in 2 sentences.",
+      "reply_preview": "A list is mutable, meaning you can change, add, or remove elements after creation, while a tuple is immutable, so its contents are fixed once it's created. Lists use square brackets [ ], whereas tuples use parentheses ( )."
+    },
+    {
+      "idx": 7,
+      "ok": true,
+      "latency_ms": 26337,
+      "used_messages": 1,
+      "model": "unsloth/Kimi-K2-Instruct-GGUF",
+      "prompt": "Create a regex to validate a simple email and explain one limitation.",
+      "reply_preview": "Regex (simple but usable):\n```\n^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$\n```\n\nOne limitation:  \nIt only allows ASCII letters in the domain part, so internationalized domains like “müller.de” (which use punycode or Unicode) will not match."
+    },
+    {
+      "idx": 8,
+      "ok": true,
+      "latency_ms": 71404,
+      "used_messages": 1,
+      "model": "unsloth/Kimi-K2-Instruct-GGUF",
+      "prompt": "Code generation test: Write a Python function fizzbuzz(n) that returns a list of strings from 1..n with Fizz/Buzz rules, include type hints and docstring only.",
+      "reply_preview": "```python\nfrom typing import List\n\ndef fizzbuzz(n: int) -> List[str]:\n    \"\"\"\n    Generate a list of strings from 1 to n applying Fizz/Buzz rules.\n\n    Rules:\n    - Multiples of 3 are replaced with \"Fizz\".\n    - Multiples of 5 are replaced with \"Buzz\".\n    - Multiples of both 3 and 5 are replaced with \"FizzBuzz\".\n    - All other numbers are"
+    },
+    {
+      "idx": 9,
+      "ok": true,
+      "latency_ms": 15485,
+      "used_messages": 1,
+      "model": "unsloth/Kimi-K2-Instruct-GGUF",
+      "prompt": "Given JSON {'a':1,'b':2}, show Python code to add key c=3 and print it.",
+      "reply_preview": "```python\nimport json\n\ndata = {'a': 1, 'b': 2}\ndata['c'] = 3\nprint(json.dumps(data))\n```"
+    },
+    {
+      "idx": 10,
+      "ok": true,
+      "latency_ms": 33040,
+      "used_messages": 1,
+      "model": "unsloth/Kimi-K2-Instruct-GGUF",
+      "prompt": "Provide a 4-step plan to troubleshoot a failing HTTP API endpoint.",
+      "reply_preview": "4-Step Plan to Troubleshoot a Failing HTTP API Endpoint\n\n1. Confirm the Failure & Gather Context  \n   • Reproduce the issue with curl/Postman: `curl -v https://api.example.com/v1/users/42`  \n   • Capture the exact status code, response time, and body.  \n   • Note the time stamp, caller IP, and any correlation IDs from logs.  \n   • Check if the failure is intermittent or persistent, and"
+    }
+  ]
+}

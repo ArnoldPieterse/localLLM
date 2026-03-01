@@ -1,0 +1,26 @@
+[project]
+name = "local-llm-api-host"
+version = "0.1.0"
+description = "Local LLM host fully controllable via API with auto model discovery/download"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.116.0",
+  "uvicorn[standard]>=0.32.0",
+  "pydantic>=2.9.0",
+  "pydantic-settings>=2.6.0",
+  "PyYAML>=6.0.2",
+  "huggingface_hub>=0.35.0",
+  "llama-cpp-python>=0.3.0",
+  "psutil>=6.1.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["app"]
+
+[tool.uvicorn]
+factory = false

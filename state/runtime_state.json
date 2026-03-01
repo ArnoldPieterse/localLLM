@@ -1,0 +1,890 @@
+{
+  "current_model": {
+    "repo_id": "unsloth/Kimi-K2-Instruct-GGUF",
+    "filename": "UD-IQ1_S/Kimi-K2-Instruct-UD-IQ1_S-00001-of-00006.gguf",
+    "local_path": "c:\\projects\\localLLM\\models\\unsloth--Kimi-K2-Instruct-GGUF\\UD-IQ1_S\\Kimi-K2-Instruct-UD-IQ1_S-00001-of-00006.gguf",
+    "n_ctx": 131072,
+    "n_threads": 20,
+    "n_gpu_layers": 0
+  },
+  "sessions": {
+    "outage-test": [
+      {
+        "role": "user",
+        "content": "Power outage continuity marker: 98765"
+      },
+      {
+        "role": "assistant",
+        "content": "Received. Power outage continuity marker 98765 acknowledged."
+      }
+    ],
+    "default": [
+      {
+        "role": "user",
+        "content": "Reply with exactly: RECOVERY_OK"
+      },
+      {
+        "role": "assistant",
+        "content": "RECOVERY_OK"
+      },
+      {
+        "role": "user",
+        "content": "Return only: WARM_OK"
+      },
+      {
+        "role": "assistant",
+        "content": "WARM_OK"
+      }
+    ],
+    "copilot-send": [
+      {
+        "role": "user",
+        "content": "Spell strawberry and describe it."
+      },
+      {
+        "role": "assistant",
+        "content": "Strawberry.\n\nA strawberry is a small, heart-shaped or conical fruit with a bright red exterior dotted by tiny, pale seeds (achenes) that cling to its outer surface. Its flesh is juicy, tender, and ranges from pinkish-red to deep scarlet. At the top, where it was once attached to the stem, it sports a fresh green, leafy cap of sepals that form a star-like pattern. When ripe, it offers a sweet aroma and a flavor that balances intense sweetness with a bright, tangy acidity\u2014like a burst of sun-warmed candy kissed by the faintest hint of tartness."
+      }
+    ],
+    "ctx-full-test": [
+      {
+        "role": "user",
+        "content": "Reply with exactly: ok"
+      },
+      {
+        "role": "assistant",
+        "content": "ok"
+      }
+    ],
+    "test-run-20260301193445-1": [
+      {
+        "role": "user",
+        "content": "Say hello in one short sentence."
+      },
+      {
+        "role": "assistant",
+        "content": "Hello!"
+      }
+    ],
+    "test-run-20260301193505-2": [
+      {
+        "role": "user",
+        "content": "Summarize the benefits of local LLMs in 3 bullet points."
+      },
+      {
+        "role": "assistant",
+        "content": "- **Privacy & Compliance** \u2013 No data ever leaves your device, eliminating exposure to third-party servers and simplifying GDPR, HIPAA or other regulatory requirements.  \n- **Cost Predictability** \u2013 One-time download or modest hardware cost instead of ongoing per-token fees, making usage volume effectively free after the initial investment.  \n- **Latency & Control** \u2013 Millisecond response times with no network hops, plus full freedom to customize the model, code, and system prompts without external rate limits or policy constraints."
+      }
+    ],
+    "test-run-20260301193554-3": [
+      {
+        "role": "user",
+        "content": "What is 27*14? Return just the number."
+      },
+      {
+        "role": "assistant",
+        "content": "378"
+      }
+    ],
+    "test-run-1772357759-1": [
+      {
+        "role": "user",
+        "content": "Say hello in one short sentence."
+      },
+      {
+        "role": "assistant",
+        "content": "Hello!"
+      },
+      {
+        "role": "user",
+        "content": "Say hello in one short sentence."
+      },
+      {
+        "role": "assistant",
+        "content": "Hello!"
+      }
+    ],
+    "test-run-20260301193559-4": [
+      {
+        "role": "user",
+        "content": "Write a haiku about debugging."
+      },
+      {
+        "role": "assistant",
+        "content": "Silent red error\u2014  \nline by line, light breaks the dark;  \nbug exhales and dies."
+      }
+    ],
+    "test-run-1772357759-2": [
+      {
+        "role": "user",
+        "content": "Summarize the benefits of local LLMs in 3 bullet points."
+      },
+      {
+        "role": "assistant",
+        "content": "- **Complete data privacy**: Your prompts, documents, and model outputs never leave your device or on-prem hardware\u2014no cloud leaks, subpoenas, or training-data scandals.  \n- **Total control & customization**: Fine-tune on proprietary data, swap model sizes or quantization levels on the fly, and enforce deterministic behavior for reproducible results.  \n- **Zero latency & offline resilience**: Inference happens on GPUs you own, eliminating network round-trips and guaranteeing uptime even when the internet is down."
+      },
+      {
+        "role": "user",
+        "content": "Summarize the benefits of local LLMs in 3 bullet points."
+      },
+      {
+        "role": "assistant",
+        "content": "- **Privacy & Control**: Your data never leaves your device, eliminating cloud-based privacy risks and giving you full ownership of your information and model behavior.  \n- **Cost & Latency**: No API fees or network delays\u2014run unlimited, low-latency inference on commodity hardware once the model is deployed.  \n- **Customization & Offline Use**: Fine-tune freely for niche tasks or sensitive domains and operate reliably without internet access or vendor lock-in."
+      }
+    ],
+    "test-run-20260301193612-5": [
+      {
+        "role": "user",
+        "content": "Give 5 Python standard library modules useful for scripting."
+      },
+      {
+        "role": "assistant",
+        "content": "Here are five handy standard-library modules that fit perfectly into everyday scripting tasks:\n\n1. `argparse` \u2013 turn your one-off scripts into proper CLI tools with flags, help text, and sensible defaults.  \n2. `pathlib` \u2013 stop writing brittle `os.path.join(...)` chains and just use `Path` objects for all file/directory wrangling.  \n3. `subprocess` \u2013 run external commands, capture their output, and handle exit codes without ever leaving Python.  \n4. `shutil` \u2013 high-level file operations (copy, move, archive, etc.) without re-implementing the wheel.  \n5. `tempfile` \u2013 create throw-away files/directories that auto-clean themselves when you\u2019re done."
+      }
+    ],
+    "test-run-20260301193815-6": [
+      {
+        "role": "user",
+        "content": "Explain the difference between list and tuple in Python in 2 sentences."
+      },
+      {
+        "role": "assistant",
+        "content": "A list is mutable\u2014you can change its contents, size, and order after creation\u2014while a tuple is immutable and cannot be altered once defined. This difference makes lists ideal for ordered collections that may evolve, whereas tuples serve as fixed-size, hashable records suitable for use as dictionary keys."
+      }
+    ],
+    "test-run-1772357759-3": [
+      {
+        "role": "user",
+        "content": "What is 27*14? Return just the number."
+      },
+      {
+        "role": "assistant",
+        "content": "378"
+      },
+      {
+        "role": "user",
+        "content": "What is 27*14? Return just the number."
+      },
+      {
+        "role": "assistant",
+        "content": "378"
+      }
+    ],
+    "test-run-20260301193845-7": [
+      {
+        "role": "user",
+        "content": "Create a regex to validate a simple email and explain one limitation."
+      },
+      {
+        "role": "assistant",
+        "content": "Regex:\n```\n^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$\n```\n\nOne limitation:\nIt only allows a single \u201cdot-and-letters\u201d suffix (e.g., `.com`, `.info`) so addresses like `user@sub.domain.co.uk` or `user@192.168.1.1` will be rejected even though they are technically valid."
+      }
+    ],
+    "test-run-1772357759-4": [
+      {
+        "role": "user",
+        "content": "Write a haiku about debugging."
+      },
+      {
+        "role": "assistant",
+        "content": "Silent stack trace glows,  \none missing semicolon\u2014  \nbug whispers, then dies."
+      },
+      {
+        "role": "user",
+        "content": "Write a haiku about debugging."
+      },
+      {
+        "role": "assistant",
+        "content": "Silent cursor blinks\u2014  \na semicolon misplaced  \nbugs fade, light returns"
+      }
+    ],
+    "test-run-20260301193933-8": [
+      {
+        "role": "user",
+        "content": "Code generation test: Write a Python function `fizzbuzz(n)` that returns a list of strings from 1..n with Fizz/Buzz rules, include type hints and docstring only."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nfrom typing import List\n\ndef fizzbuzz(n: int) -> List[str]:\n    \"\"\"Generate a list of strings from 1 to n applying Fizz/Buzz rules.\n\n    Rules:\n    - For multiples of 3, use \"Fizz\".\n    - For multiples of 5, use \"Buzz\".\n    - For multiples of both 3 and 5, use \"FizzBuzz\".\n    - Otherwise, use the number as a string.\n\n    Args:\n        n: Upper bound (inclusive) for the sequence generation.\n\n    Returns:\n        A list of strings as described above.\n    \"\"\"\n    return [\n        \"FizzBuzz\" if i % 15 == 0\n        else \"Fizz\" if i % 3 == 0\n        else \"Buzz\" if i % 5 == 0\n        else str(i)\n        for i in range(1, n + 1)\n    ]\n```"
+      }
+    ],
+    "test-run-1772357759-5": [
+      {
+        "role": "user",
+        "content": "Give 5 Python standard library modules useful for scripting."
+      },
+      {
+        "role": "assistant",
+        "content": "Here are 5 Python standard-library modules that are especially handy for quick scripting tasks:\n\n1. argparse \u2013 Parse command-line arguments and generate help text with just a few lines.\n2. pathlib \u2013 Work with file paths in an OS-agnostic, object-oriented way (no more os.path.join headaches).\n3. shutil \u2013 High-level file operations like copy, move, rmtree, etc., without shelling out.\n4. subprocess \u2013 Run external commands, capture output, or pipe data without leaving Python.\n5. json \u2013 Read/write JSON files directly from Python data structures (dictionaries \u2194 JSON)."
+      },
+      {
+        "role": "user",
+        "content": "Give 5 Python standard library modules useful for scripting."
+      },
+      {
+        "role": "assistant",
+        "content": "Here are five standard-library modules that are especially handy for everyday scripting tasks:\n\n1. `argparse` \u2013 Parse command-line arguments and generate help automatically.  \n   ```python\n   import argparse\n   ```\n\n2. `pathlib` \u2013 Clean, object-oriented filesystem paths manipulation.  \n   ```python\n   from pathlib import Path\n   ```\n\n3. `subprocess` \u2013 Spawn new processes, connect to their I/O, and obtain their return codes.  \n   ```python\n   import subprocess\n   ```\n\n4. `shutil` \u2013 High-level file operations (copy, move, archive, etc.).  \n   ```python\n   import shutil\n   ```\n\n5. `tempfile` \u2013 Create temporary files/directories and get their cleaned-up paths.  \n   ```python\n   import tempfile\n   ```"
+      }
+    ],
+    "test-run-1772357759-6": [
+      {
+        "role": "user",
+        "content": "Explain the difference between list and tuple in Python in 2 sentences."
+      },
+      {
+        "role": "assistant",
+        "content": "A list is mutable, meaning you can change, add, or remove items after creation, whereas a tuple is immutable and cannot be modified once defined. Lists use square brackets `[...]`, while tuples use parentheses `(...)`, and this distinction reflects their intended use: lists for collections that may change, tuples for fixed data."
+      },
+      {
+        "role": "user",
+        "content": "Explain the difference between list and tuple in Python in 2 sentences."
+      },
+      {
+        "role": "assistant",
+        "content": "A list is mutable\u2014you can change, add, or remove elements\u2014while a tuple is immutable, meaning once created its contents cannot be changed. Lists use square brackets [\u2026] and tuples use parentheses (\u2026), and because of this immutability, tuples are slightly faster and can serve as dictionary keys or set members, whereas lists cannot."
+      }
+    ],
+    "test-run-20260301194247-9": [
+      {
+        "role": "user",
+        "content": "Given JSON {\"a\":1,\"b\":2}, show Python code to add key c=3 and print it."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nimport json\n\n# Original JSON\ndata = {\"a\": 1, \"b\": 2}\n\n# Add key \"c\" with value 3\ndata[\"c\"] = 3\n\n# Print the updated dictionary\nprint(json.dumps(data, indent=2))\n```\n\nOutput:\n```\n{\n  \"a\": 1,\n  \"b\": 2,\n  \"c\": 3\n}\n```"
+      }
+    ],
+    "test-run-20260301194425-10": [
+      {
+        "role": "user",
+        "content": "Provide a 4-step plan to troubleshoot a failing HTTP API endpoint."
+      },
+      {
+        "role": "assistant",
+        "content": "4-Step Troubleshooting Plan for a Failing HTTP API Endpoint\n\n1. Isolate & Scope  \n   \u2022 Confirm the failure signature: exact endpoint path, HTTP verb, reproducing client, timestamp, error code/message, latency.  \n   \u2022 Check whether the failure is global (all users) or scoped (specific tenant / region / header / payload).  \n   \u2022 Capture a minimal failing request (curl/Postman) and a working request (if any) for side-by-side comparison.\n\n2. Trace the Request Path  \n   \u2022 From client to wire: verify DNS, TLS (cert expiry, SNI), TCP handshake (curl -w).  \n   \u2022 Gateway / Load-balancer: review logs for 4xx/5xx counts, timeouts, health-check status.  \n   \u2022 Application layer: tail the service logs at entry (reverse proxy \u2192 app) for correlation IDs.  \n   \u2022 Downstream: check database, cache, or internal service calls the endpoint depends on; look for connection resets, query timeouts, or 500s logged inside the handler.\n\n3. Reproduce with Telemetry  \n   \u2022 Turn on DEBUG/INFO logging for the handler route, record SQL queries, cache keys, and external API calls.  \n   \u2022 Attach a profiler/trace (OpenTelemetry, AWS X-Ray, etc.) to pinpoint the exact function or query that fails.  \n   \u2022 Compare observed latency vs. p95 baseline to spot anomalies (cold starts, lock waits, GC pauses).\n\n4. Fix & Verify  \n   \u2022 Apply a targeted fix (rollback, patch, scale-out, or tune a query).  \n   \u2022 Re-deploy behind a feature flag or canary if possible.  \n   \u2022 Re-run the minimal failing request and watch success rate, latency, and log noise for 5-10 minutes.  \n   \u2022 If resolved, capture RCA notes (root-cause, PR, metrics delta); if not, loop back to Step 2 with the new telemetry."
+      }
+    ],
+    "test-run-1772357759-7": [
+      {
+        "role": "user",
+        "content": "Create a regex to validate a simple email and explain one limitation."
+      },
+      {
+        "role": "assistant",
+        "content": "Regex (loose/simple version):\n```\n^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$\n```\n\nWhat it does:\n\u2022 `^[A-Za-z0-9._%+-]+`  \u2014 one or more allowed characters in the mailbox part, starting the address\n\u2022 `@`                 \u2014 the literal at-sign separator\n\u2022 `[A-Za-z0-9.-]+`    \u2014 one or more allowed characters in the domain name\n\u2022 `\\.`                \u2014 a literal dot before the TLD\n\u2022 `[A-Za-z]{2,}$`     \u2014 at least two alphabetic characters for the TLD, ending the string\n\nOne clear limitation:  \nIt allows multiple dots in sequence (e.g., `john@sub..example..com`) and technically permits non-existent top-level domains (e.g., `.xyzxyz`). The expression trades strict RFC-compliance for brevity and readability, so many technically invalid addresses (per RFC 5322) can pass."
+      },
+      {
+        "role": "user",
+        "content": "Create a regex to validate a simple email and explain one limitation."
+      },
+      {
+        "role": "assistant",
+        "content": "Regex\n```\n^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$\n```\n\nOne limitation  \nThis pattern allows multiple dots in sequence (e.g., `user@sub..domain.com`), which the official RFC 5322 spec forbids."
+      }
+    ],
+    "test-run-1772357759-8": [
+      {
+        "role": "user",
+        "content": "Code generation test: Write a Python function fizzbuzz(n) that returns a list of strings from 1..n with Fizz/Buzz rules, include type hints and docstring only."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nfrom typing import List\n\ndef fizzbuzz(n: int) -> List[str]:\n    \"\"\"Return a list of strings from 1..n following Fizz/Buzz rules.\"\"\"\n    result = []\n    for i in range(1, n + 1):\n        if i % 15 == 0:\n            result.append(\"FizzBuzz\")\n        elif i % 3 == 0:\n            result.append(\"Fizz\")\n        elif i % 5 == 0:\n            result.append(\"Buzz\")\n        else:\n            result.append(str(i))\n    return result\n```"
+      },
+      {
+        "role": "user",
+        "content": "Code generation test: Write a Python function fizzbuzz(n) that returns a list of strings from 1..n with Fizz/Buzz rules, include type hints and docstring only."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nfrom typing import List\n\ndef fizzbuzz(n: int) -> List[str]:\n    \"\"\"\n    Return a list of strings representing numbers from 1 to n, applying the classic\n    FizzBuzz rules:\n    - If a number is divisible by 3, replace it with \"Fizz\".\n    - If a number is divisible by 5, replace it with \"Buzz\".\n    - If a number is divisible by both 3 and 5, replace it with \"FizzBuzz\".\n    - Otherwise, keep the number as a string.\n\n    Args:\n        n: The inclusive upper bound (must be a positive integer).\n\n    Returns:\n        A list of strings, one for each number from 1 to n, following the rules above.\n    \"\"\"\n    return [\n        \"FizzBuzz\" if i % 15 == 0 else\n        \"Buzz\" if i % 5 == 0 else\n        \"Fizz\" if i % 3 == 0 else\n        str(i)\n        for i in range(1, n + 1)\n    ]\n```"
+      }
+    ],
+    "test-run-1772358658-1": [
+      {
+        "role": "user",
+        "content": "Say hello in one short sentence."
+      },
+      {
+        "role": "assistant",
+        "content": "Hello!"
+      },
+      {
+        "role": "user",
+        "content": "Say hello in one short sentence."
+      },
+      {
+        "role": "assistant",
+        "content": "Hello!"
+      }
+    ],
+    "test-run-1772357759-9": [
+      {
+        "role": "user",
+        "content": "Given JSON {'a':1,'b':2}, show Python code to add key c=3 and print it."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nimport json\n\ndata = {'a': 1, 'b': 2}\ndata['c'] = 3\n\nprint(json.dumps(data))\n```"
+      },
+      {
+        "role": "user",
+        "content": "Given JSON {'a':1,'b':2}, show Python code to add key c=3 and print it."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nimport json\n\n# Given JSON\ndata = {'a': 1, 'b': 2}\n\n# Add key 'c' with value 3\ndata['c'] = 3\n\n# Print the updated JSON\nprint(json.dumps(data))\n```"
+      }
+    ],
+    "test-run-1772358658-2": [
+      {
+        "role": "user",
+        "content": "Summarize the benefits of local LLMs in 3 bullet points."
+      },
+      {
+        "role": "assistant",
+        "content": "- **Privacy & Security**: Data never leaves your device\u2014ideal for sensitive or regulated environments.  \n- **Latency & Offline Access**: No network delays; works even without an internet connection.  \n- **Cost Control**: Eliminates ongoing API fees and vendor lock-in; predictable, one-time setup cost."
+      },
+      {
+        "role": "user",
+        "content": "Summarize the benefits of local LLMs in 3 bullet points."
+      },
+      {
+        "role": "assistant",
+        "content": "- **Privacy & Compliance**: Full data stays on-premise, eliminating exposure to third parties and easing GDPR/HIPAA adherence.  \n- **Cost Predictability**: One-time setup + incremental hardware beats recurring cloud-token charges, especially at high volumes.  \n- **Custom Control**: Fine-tune for domain jargon, integrate proprietary APIs, or throttle latency\u2014all without external rate limits."
+      }
+    ],
+    "test-run-1772357759-10": [
+      {
+        "role": "user",
+        "content": "Provide a 4-step plan to troubleshoot a failing HTTP API endpoint."
+      },
+      {
+        "role": "assistant",
+        "content": "4-Step Plan to Troubleshoot a Failing HTTP API Endpoint\n\n1. Isolate the Failure  \n   a. Confirm the symptom: Record the exact error code(s), response time, and payload size.  \n   b. Reproduce with minimal input: Curl or Postman the same request from the same network path (client \u2192 load balancer \u2192 server) to rule out client-side issues.  \n   c. Freeze the timeline: Note when the first failure appeared and what changed in code, infra, or traffic in the last 1\u201324 h.\n\n2. Inspect the Request/Response Chain  \n   a. Capture raw traffic: Use tcpdump, Wireshark, or API gateway logs to ensure the request is leaving the client intact.  \n   b. Check each hop:  \n      \u2022 DNS resolution (`nslookup`, `dig`).  \n      \u2022 TLS handshake (`openssl s_client -connect`).  \n      \u2022 HTTP layer (`curl -v`).  \n   c. Compare a failing request with a working one side-by-side for headers, query params, body, and path.\n\n3. Analyze Server-Side Logs and Metrics  \n   a. Filter logs for the exact correlation ID of the failing call to see where the request drops (reverse-proxy? app? DB?).  \n   b. Scan metrics: 4xx vs 5xx counts, latency P99, CPU, memory, GC pauses, connection-pool saturation, and error rate spikes.  \n   c. Confirm the endpoint\u2019s code path is reached: look for the first log line that should appear on entry and the last line before it exits.\n\n4. Validate and Roll Forward or Roll Back  \n   a. Create a minimal reproduction in a staging environment using the same image/build and dataset.  \n   b. If reproduces \u2192 binary-search the diff: roll back to the last known good build or toggle feature flags to identify the offending change.  \n   c. If no repro \u2192 suspect infra: restart in order LB \u2192 reverse-proxy \u2192 app \u2192 downstream dependencies, watching metrics at each restart.  \n   d. Once root cause is found, patch or roll back, then add regression tests and dashboards to catch the same class of failures earlier."
+      },
+      {
+        "role": "user",
+        "content": "Provide a 4-step plan to troubleshoot a failing HTTP API endpoint."
+      },
+      {
+        "role": "assistant",
+        "content": "Four-Step Plan to Troubleshoot a Failing HTTP API Endpoint  \n(Concise, repeatable, and tool-agnostic)\n\nStep 1 \u2013 Confirm the Failure and Gather Context  \n\u2022 Reproduce the failure: use curl/Postman, browser dev tools, or your test suite with the exact headers, body, and query params that trigger the problem.  \n\u2022 Capture the error signature: status code, response body, latency, and timestamp.  \n\u2022 Note the environment: endpoint URL, deployed version, region, and any recent code/config changes.  \n\u2022 Record a minimal failing request ID or trace ID if the API provides one.  \n\nStep 2 \u2013 Isolate the Error Layer (Client, Network, Server)  \n\u2022 Client: verify the request leaves your machine correctly (curl -v, --trace-ascii).  \n\u2022 Network: check DNS resolution, TLS handshake, proxy/firewall rules, and packet captures if needed.  \n\u2022 Server: read the first byte returned (status line + headers). A non-2xx or timeout points to the server; a dropped connection points to the network.  \n\u2022 If you have access to server-side logs/metrics, look for matching trace IDs from Step 1; if not, proceed to Step 3.\n\nStep 3 \u2013 Inspect Server-Side Logs & Metrics  \n\u2022 Open logs for the last 5\u201310 minutes around the failing timestamp. Filter by trace/request ID.  \n\u2022 Look for 4xx vs 5xx patterns, latency spikes, memory/CPU saturation, or database timeouts.  \n\u2022 Check downstream dependencies (DB, cache, auth service) for correlated errors.  \n\u2022 If logs are missing or inconclusive, enable DEBUG or bump verbosity on a single instance and rerun the minimal failing request.\n\nStep 4 \u2013 Reproduce & Iterate  \n\u2022 Create a minimal failing test (curl + exact headers) and run it against:  \n  \u2013 Local dev server (to rule out production-only issues).  \n  \u2013 Staging or previous known-good version (to identify regression).  \n  \u2013 A single instance/container (bypassing load balancer) to remove concurrency variables.  \n\u2022 Fix the root cause (code, config, infra) and redeploy.  \n\u2022 Re-run the minimal test; if it passes, scale the fix and update regression tests."
+      }
+    ],
+    "test-run-1772358658-3": [
+      {
+        "role": "user",
+        "content": "What is 27*14? Return just the number."
+      },
+      {
+        "role": "assistant",
+        "content": "378"
+      },
+      {
+        "role": "user",
+        "content": "What is 27*14? Return just the number."
+      },
+      {
+        "role": "assistant",
+        "content": "378"
+      }
+    ],
+    "test-run-1772358658-4": [
+      {
+        "role": "user",
+        "content": "Write a haiku about debugging."
+      },
+      {
+        "role": "assistant",
+        "content": "Silent cursor blinks\u2014  \na semicolon hides deep.  \nFix breaks; bugs stay."
+      },
+      {
+        "role": "user",
+        "content": "Write a haiku about debugging."
+      },
+      {
+        "role": "assistant",
+        "content": "Silent cursor blinks  \nLogic splits\u2014then suddenly  \nThe bug exhales green"
+      }
+    ],
+    "test-run-1772358658-5": [
+      {
+        "role": "user",
+        "content": "Give 5 Python standard library modules useful for scripting."
+      },
+      {
+        "role": "assistant",
+        "content": "Here are five standard-library modules that are especially handy when you\u2019re writing quick, everyday Python scripts:\n\n1. **os** \u2013 file-system and process operations (walk directories, spawn commands, check paths).  \n2. **sys** \u2013 command-line arguments via `sys.argv`, low-level I/O via `sys.stdin/out/err`, exit codes via `sys.exit()`.  \n3. **argparse** \u2013 turn a one-off script into a polished CLI with flags, help text, and auto-generated usage messages.  \n4. **pathlib** \u2013 object-oriented replacement for `os.path` that makes file/directory handling more readable (`Path.glob()`, `Path.iterdir()`, `Path.read_text()`).  \n5. **shutil** \u2013 high-level file operations like copy, move, rmtree, and archiving that save you from manual loops or shell calls."
+      },
+      {
+        "role": "user",
+        "content": "Give 5 Python standard library modules useful for scripting."
+      },
+      {
+        "role": "assistant",
+        "content": "Here are five handy standard-library modules you often reach for when writing quick one-off scripts:\n\n1. **argparse** \u2013 lets you turn \u201cpython myscript.py --verbose 42\u201d into something meaningful without re-inventing option parsing.  \n2. **os.path / pathlib** \u2013 cross-platform file-path construction, walking trees, checking existence, etc.  \n3. **shutil** \u2013 copy, move, archive, and recursively delete directories when you need more than basic open/write.  \n4. **subprocess** \u2013 run external commands, capture stdout/stderr, and handle exit codes without leaving Python.  \n5. **tempfile** \u2013 create throw-away files or directories that auto-clean themselves when the script ends."
+      }
+    ],
+    "test-run-1772358658-6": [
+      {
+        "role": "user",
+        "content": "Explain the difference between list and tuple in Python in 2 sentences."
+      },
+      {
+        "role": "assistant",
+        "content": "A list is a mutable, ordered collection that can be resized and modified in-place, while a tuple is an immutable, ordered collection whose length and contents cannot change after creation. Because of this, lists support methods like append() and sort(), whereas tuples provide only read-only operations and are typically used for fixed data, making them slightly faster and safer for hashable keys."
+      },
+      {
+        "role": "user",
+        "content": "Explain the difference between list and tuple in Python in 2 sentences."
+      },
+      {
+        "role": "assistant",
+        "content": "In Python, a list is mutable\u2014you can change, add, or remove elements after it\u2019s created\u2014whereas a tuple is immutable, so its contents are fixed once defined. Lists use square brackets [ ] and tuples use parentheses ( ), and this immutability makes tuples slightly faster and safer for constant data."
+      }
+    ],
+    "test-run-1772358658-7": [
+      {
+        "role": "user",
+        "content": "Create a regex to validate a simple email and explain one limitation."
+      },
+      {
+        "role": "assistant",
+        "content": "Regex (case-insensitive, no leading/trailing anchors):\n\n```\n^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$\n```\n\nQuick explanation:\n- Local part: letters, digits, and the literal characters . _ % + -  \n- Domain: letters, digits, dots, hyphens, and at least one dot followed by 2+ letters  \n- Anchors `^ \u2026 $` force the whole string to match the pattern.\n\nLimitation:\nIt does not allow quoted strings, dots at the start or end of the local part, or non-ASCII characters, so addresses like `\"john..doe\"@example.co.uk` or `jos\u00e9@example.com` will not be accepted even though they\u2019re valid per the full RFC 5322 spec."
+      },
+      {
+        "role": "user",
+        "content": "Create a regex to validate a simple email and explain one limitation."
+      },
+      {
+        "role": "assistant",
+        "content": "Regex\n```\n^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$\n```\n\nOne limitation  \nIt rejects perfectly valid addresses such as `user@sub.mail.example.co.uk` (more than two labels after the \u201c@\u201d) and fails to permit quoted local parts like `\"John Doe\"@example.com`."
+      }
+    ],
+    "test-run-1772359351-1": [
+      {
+        "role": "user",
+        "content": "Say hello in one short sentence."
+      },
+      {
+        "role": "assistant",
+        "content": "Hello!"
+      }
+    ],
+    "test-run-1772358658-8": [
+      {
+        "role": "user",
+        "content": "Code generation test: Write a Python function fizzbuzz(n) that returns a list of strings from 1..n with Fizz/Buzz rules, include type hints and docstring only."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nfrom typing import List\n\ndef fizzbuzz(n: int) -> List[str]:\n    \"\"\"\n    Generate a list of strings from 1 to n, applying Fizz/Buzz rules.\n\n    For multiples of 3, \"Fizz\" is substituted.\n    For multiples of 5, \"Buzz\" is substituted.\n    For multiples of both 3 and 5, \"FizzBuzz\" is substituted.\n\n    Parameters\n    ----------\n    n : int\n        Upper bound of the range (inclusive).\n\n    Returns\n    -------\n    List[str]\n        List containing the numbers 1..n as strings, with substitutions\n        according to the Fizz/Buzz rules.\n    \"\"\"\n```"
+      },
+      {
+        "role": "user",
+        "content": "Code generation test: Write a Python function fizzbuzz(n) that returns a list of strings from 1..n with Fizz/Buzz rules, include type hints and docstring only."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nfrom typing import List\n\ndef fizzbuzz(n: int) -> List[str]:\n    \"\"\"\n    Generate a list of strings from 1 to n, applying Fizz/Buzz rules:\n    - Numbers divisible by 3 are replaced with \"Fizz\".\n    - Numbers divisible by 5 are replaced with \"Buzz\".\n    - Numbers divisible by both 3 and 5 are replaced with \"FizzBuzz\".\n    - All other numbers remain as their string representation.\n\n    Args:\n        n (int): The upper bound (inclusive) for the sequence.\n\n    Returns:\n        List[str]: A list of strings following the Fizz/Buzz rules.\n    \"\"\"\n    return [\n        \"FizzBuzz\" if i % 15 == 0\n        else \"Buzz\" if i % 5 == 0\n        else \"Fizz\" if i % 3 == 0\n        else str(i)\n        for i in range(1, n + 1)\n    ]\n```"
+      }
+    ],
+    "test-run-1772359351-2": [
+      {
+        "role": "user",
+        "content": "Summarize the benefits of local LLMs in 3 bullet points."
+      },
+      {
+        "role": "assistant",
+        "content": "- **Enhanced Privacy** \u2013 All data stays on your device, eliminating cloud exposure and ensuring sensitive information remains confidential.  \n- **Greater Control & Customization** \u2013 Users can fine-tune models for specific needs, adjust parameters, and operate without reliance on external APIs or service restrictions.  \n- **Low Latency & Offline Reliability** \u2013 Eliminates internet dependency, delivering instant responses even in remote or restricted environments."
+      }
+    ],
+    "test-run-1772359351-3": [
+      {
+        "role": "user",
+        "content": "What is 27*14? Return just the number."
+      },
+      {
+        "role": "assistant",
+        "content": "378"
+      }
+    ],
+    "test-run-1772358658-9": [
+      {
+        "role": "user",
+        "content": "Given JSON {'a':1,'b':2}, show Python code to add key c=3 and print it."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nimport json\n\ndata = {'a': 1, 'b': 2}\ndata['c'] = 3\nprint(json.dumps(data))\n```"
+      },
+      {
+        "role": "user",
+        "content": "Given JSON {'a':1,'b':2}, show Python code to add key c=3 and print it."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nimport json\n\ndata = {'a': 1, 'b': 2}\ndata['c'] = 3\nprint(json.dumps(data))\n```"
+      }
+    ],
+    "test-run-1772359351-4": [
+      {
+        "role": "user",
+        "content": "Write a haiku about debugging."
+      },
+      {
+        "role": "assistant",
+        "content": "Silent code breaks\u2014  \na cursor blinks, then reveals  \nthe missing semicolon."
+      }
+    ],
+    "test-run-1772358658-10": [
+      {
+        "role": "user",
+        "content": "Provide a 4-step plan to troubleshoot a failing HTTP API endpoint."
+      },
+      {
+        "role": "assistant",
+        "content": "4-Step Plan to Troubleshoot a Failing HTTP API Endpoint\n-----\n\n1. **Confirm the symptoms and gather evidence**  \n   - Reproduce the failure from **outside** the system (e.g., curl/Postman) and log the exact response: status code, headers, body, latency.  \n   - Collect the **time stamp, request ID/trace ID** from the response headers, and any correlation IDs from logs.  \n   - Ask: Is the failure permanent or intermittent? Which clients/IPs see the failure?  \n   - **Deliverable**: a concise ticket that contains the failing request, expected behavior, and evidence (screenshots, raw curl output, or HAR file).\n\n2. **Check the network path**  \n   - DNS: `dig <host>` or `nslookup` to verify the hostname resolves and TTLs match expectations.  \n   - TCP/TLS: `curl -v --trace` or `openssl s_client -connect` to see if the handshake or connection times out.  \n   - Routing/firewalls: `traceroute`, `mtr`, or cloud-provider health checks to confirm packets reach the target.  \n   - **Red flag indicators**: TLS handshake failures, connection resets, or timeouts at the TCP layer.\n\n3. **Inspect the endpoint\u2019s immediate upstream**  \n   - **Load balancer / API gateway**: Check status codes, target health checks, and recent configuration changes (e.g., new routing rules, certs).  \n   - **Container/runtime**: `kubectl get pods`, `docker ps`, or ECS task status; ensure CPU/memory are healthy and the container is not crash-looping.  \n   - **Logs**: Search for the trace/request ID in the last 5 minutes of logs for stack traces, 5xx errors, or memory spikes.  \n   - **Quick fixes**: restart/redeploy if the container is stuck; rollback last deployment if a new release coincides with the failure.\n\n4. **Validate application-level correctness**  \n   - Local test: spin the exact failing request against the container locally or via a debug sidecar to reproduce the issue.  \n   - Dependency health: ping downstream DB/cache/third-party services; look for connection pool exhaustion or latency spikes.  \n   - **Code inspection**: set a breakpoint or add a temporary `/debug` route; check for unhandled exceptions, null pointer dereferences, or validation errors on the input payload.  \n   - **Final fix**: patch, push, and re-deploy; then re-run step"
+      },
+      {
+        "role": "user",
+        "content": "Provide a 4-step plan to troubleshoot a failing HTTP API endpoint."
+      },
+      {
+        "role": "assistant",
+        "content": "4-step plan to diagnose and revive a failing HTTP API endpoint\n\n1. Confirm the symptom & reproduce the call  \n   \u2022 Capture the exact failing request: URL, verb, headers, body.  \n   \u2022 Run it from an independent client (curl, Postman, or a test runner) outside the usual code path to eliminate client-side issues.  \n   \u2022 Note the precise symptom: 4xx/5xx status, hang, timeout, or connection reset.\n\n2. Isolate the failure layer  \n   \u2022 Network: ping, traceroute, DNS lookup, TLS handshake test (openssl s_client).  \n   \u2022 Gateway / LB: check health status, recent deploys, routing rules, and logs for 502/503/504.  \n   \u2022 Runtime: tail the service logs for panic/stack traces, memory/CPU spikes, or \u201ctoo many open files\u201d.  \n   \u2022 Downstream: ping DB/cache/MQ; verify no credential or quota errors.  \n   \u2022 Flag which layer first returns an error or times out\u2014this is the layer to fix first.\n\n3. Trace one failing request end-to-end  \n   \u2022 Turn on DEBUG or TRACE logging for the entrypoint handler.  \n   \u2022 Attach a correlation ID (e.g., X-Request-ID) and follow it through every hop (LB, reverse-proxy, service, DB).  \n   \u2022 Record elapsed time at each hop to find where latency jumps or the request vanishes.  \n   \u2022 If the hop is internal, add a quick /health or /debug endpoint that mimics the failing route but with no external dependencies to confirm the service itself is healthy.\n\n4. Patch & verify  \n   \u2022 If the error is in code: patch, unit-test, then canary-deploy with feature-flag off-by-default.  \n   \u2022 If infra: restart or roll back the last deployment, scale the stuck resource, or fix the firewall rule.  \n   \u2022 Re-run the original failing request; watch metrics until error rate \u2264 0.1 %.  \n   \u2022 Document the RCA in the runbook: symptom, layer, trace ID, fix, and regression test."
+      }
+    ],
+    "test-run-1772359351-5": [
+      {
+        "role": "user",
+        "content": "Give 5 Python standard library modules useful for scripting."
+      },
+      {
+        "role": "assistant",
+        "content": "Here are five handy standard-library modules you often reach for when writing quick-and-dirty scripts:\n\n1. **argparse** \u2013 turn a one-off script into a command-line tool with flags, help text, and auto-usage messages  \n2. **pathlib** \u2013 clean object-oriented filesystem paths instead of juggling os.path strings  \n3. **subprocess** \u2013 call external programs and capture their output without leaving Python  \n4. **tempfile** \u2013 safely create throw-away files or directories that clean themselves up  \n5. **shutil** \u2013 higher-level file operations (copy, move, archive, etc.) when plain os isn\u2019t enough"
+      }
+    ],
+    "test-run-1772359714-1": [
+      {
+        "role": "user",
+        "content": "Say hello in one short sentence."
+      },
+      {
+        "role": "assistant",
+        "content": "Hello!"
+      }
+    ],
+    "test-run-1772359714-2": [
+      {
+        "role": "user",
+        "content": "Summarize the benefits of local LLMs in 3 bullet points."
+      },
+      {
+        "role": "assistant",
+        "content": "- **Privacy & Compliance**: Data never leaves your device/servers, eliminating cloud-based leaks and simplifying GDPR, HIPAA, or enterprise confidentiality requirements.  \n- **Cost Predictability**: One-time setup or fixed hardware costs replace per-token cloud fees, making high-volume or continuous usage dramatically cheaper over time.  \n- **Latency & Offline Reliability**: Millisecond response times with no network dependency\u2014ideal for remote sites, vehicles, or high-availability applications where internet is unreliable or dis"
+      }
+    ],
+    "test-run-1772359714-3": [
+      {
+        "role": "user",
+        "content": "What is 27*14? Return just the number."
+      },
+      {
+        "role": "assistant",
+        "content": "378"
+      }
+    ],
+    "test-run-1772359714-4": [
+      {
+        "role": "user",
+        "content": "Write a haiku about debugging."
+      },
+      {
+        "role": "assistant",
+        "content": "Silent cursor blinks\u2014  \na semicolon hides,  \nthen the bug exhales."
+      }
+    ],
+    "test-run-1772359714-5": [
+      {
+        "role": "user",
+        "content": "Give 5 Python standard library modules useful for scripting."
+      },
+      {
+        "role": "assistant",
+        "content": "Here are five handy standard-library modules you often reach for when writing quick one-off scripts:\n\n1. **argparse** \u2013 turn your ad-hoc script into something with a proper CLI without any extra dependencies.  \n2. **pathlib** \u2013 clean, object-oriented filesystem paths instead of juggling os.path strings.  \n3. **subprocess** \u2013 run external commands, capture their output, and handle return codes.  \n4. **tempfile** \u2013 create throw-away files"
+      }
+    ],
+    "test-run-1772359714-6": [
+      {
+        "role": "user",
+        "content": "Explain the difference between list and tuple in Python in 2 sentences."
+      },
+      {
+        "role": "assistant",
+        "content": "A list is mutable, meaning its contents can be changed after creation, while a tuple is immutable and cannot be altered once defined. Lists use square brackets [ ], whereas tuples use parentheses ( )."
+      }
+    ],
+    "test-run-1772359714-7": [
+      {
+        "role": "user",
+        "content": "Create a regex to validate a simple email and explain one limitation."
+      },
+      {
+        "role": "assistant",
+        "content": "Regex (POSIX-style):\n```\n^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$\n```\n\nOne limitation:  \nIt only allows a single \u201cdot-something\u201d at the end (e.g., `.com`, `.org`) and therefore rejects technically valid addresses such as `user@example.co.uk` or `user@sub.domain.edu`, which have more than one dot in the domain part."
+      }
+    ],
+    "test-run-1772359714-8": [
+      {
+        "role": "user",
+        "content": "Code generation test: Write a Python function fizzbuzz(n) that returns a list of strings from 1..n with Fizz/Buzz rules, include type hints and docstring only."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nfrom typing import List\n\ndef fizzbuzz(n: int) -> List[str]:\n    \"\"\"\n    Generate a list of strings from 1 to n applying FizzBuzz rules.\n\n    Rules:\n    - For multiples of 3, return \"Fizz\".\n    - For multiples of 5, return \"Buzz\".\n    - For multiples of both 3 and 5, return \"FizzBuzz\".\n    - Otherwise, return the number as a string"
+      }
+    ],
+    "test-run-1772359714-9": [
+      {
+        "role": "user",
+        "content": "Given JSON {'a':1,'b':2}, show Python code to add key c=3 and print it."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nimport json\n\ndata = {'a': 1, 'b': 2}\ndata['c'] = 3\nprint(json.dumps(data))\n```"
+      }
+    ],
+    "test-run-1772359714-10": [
+      {
+        "role": "user",
+        "content": "Provide a 4-step plan to troubleshoot a failing HTTP API endpoint."
+      },
+      {
+        "role": "assistant",
+        "content": "4-Step Plan to Troubleshoot a Failing HTTP API Endpoint\n\n1. Confirm the Failure & Isolate the Scope  \n   \u2022 Reproduce the issue with `curl -v` or Postman, noting exact status code, response time, and body.  \n   \u2022 Check if the failure is universal (all clients) or specific (one IP, one token, one path).  \n   \u2022 Document the failing request\u2019s method, headers, and payload so you have a reproducible"
+      }
+    ],
+    "codegen-retry": [
+      {
+        "role": "user",
+        "content": "Write a Python function fizzbuzz(n) that returns a list of strings with FizzBuzz rules. Include type hints and a short docstring."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nfrom typing import List\n\ndef fizzbuzz(n: int) -> List[str]:\n    \"\"\"Return a list of length `n` following FizzBuzz rules:\n    - multiples of 3 \u2192 \"Fizz\"\n    - multiples of 5 \u2192 \"Buzz\"\n    - multiples of both \u2192 \"FizzBuzz\"\n    - otherwise the number itself as a string.\n    \"\"\"\n    return [\n        \"FizzBuzz\" if i % 15 == 0\n        else \"Fizz\" if i % 3 == 0\n        else \"Buzz\" if i % 5 == 0"
+      }
+    ],
+    "test-run-1772362071-1": [
+      {
+        "role": "user",
+        "content": "Say hello in one short sentence."
+      },
+      {
+        "role": "assistant",
+        "content": "Hello!"
+      }
+    ],
+    "test-run-1772362071-2": [
+      {
+        "role": "user",
+        "content": "Summarize the benefits of local LLMs in 3 bullet points."
+      },
+      {
+        "role": "assistant",
+        "content": "- **Privacy & Compliance**: Data never leaves your device/servers, eliminating cloud-based leaks and simplifying GDPR, HIPAA, or enterprise confidentiality requirements.  \n- **Cost Predictability**: One-time setup or fixed hardware costs replace per-token cloud fees, making high-volume or long-context workloads dramatically cheaper over time.  \n- **Latency & Offline Reliability**: Millisecond response times and zero dependency on external networks ensure consistent performance even in air-gapped or low-connectivity environments."
+      }
+    ],
+    "test-run-1772362165-1": [
+      {
+        "role": "user",
+        "content": "Say hello in one short sentence."
+      },
+      {
+        "role": "assistant",
+        "content": "Hello!"
+      }
+    ],
+    "test-run-1772362165-2": [
+      {
+        "role": "user",
+        "content": "Summarize the benefits of local LLMs in 3 bullet points."
+      },
+      {
+        "role": "assistant",
+        "content": "- **Privacy & Compliance**: Data never leaves your device, eliminating cloud-based leaks and simplifying GDPR/HIPAA adherence.  \n- **Cost Predictability**: One-time setup + local hardware = no per-token fees, ideal for high-volume or sensitive workloads.  \n- **Offline Reliability**: Zero dependency on external APIs\u2014works during outages, in remote areas, or in air-gapped environments."
+      }
+    ],
+    "test-run-1772362165-3": [
+      {
+        "role": "user",
+        "content": "What is 27*14? Return just the number."
+      },
+      {
+        "role": "assistant",
+        "content": "378"
+      }
+    ],
+    "test-run-1772362165-4": [
+      {
+        "role": "user",
+        "content": "Write a haiku about debugging."
+      },
+      {
+        "role": "assistant",
+        "content": "Silent breakpoint\u2014  \na rogue semicolon hides,  \nlogic wakes at dawn."
+      }
+    ],
+    "test-run-1772362165-5": [
+      {
+        "role": "user",
+        "content": "Give 5 Python standard library modules useful for scripting."
+      },
+      {
+        "role": "assistant",
+        "content": "Here are five handy standard-library modules you often reach for when writing quick command-line scripts:\n\n1. `argparse` \u2013 declarative command-line argument parsing  \n2. `pathlib` \u2013 object-oriented filesystem paths and file operations  \n3. `subprocess` \u2013 spawn new processes, capture their output, and chain shell-like pipelines  \n4. `shutil` \u2013 high-level file operations (copy, move, archive, etc.)  \n5. `tempfile` \u2013"
+      }
+    ],
+    "test-run-1772362165-6": [
+      {
+        "role": "user",
+        "content": "Explain the difference between list and tuple in Python in 2 sentences."
+      },
+      {
+        "role": "assistant",
+        "content": "A list is mutable, meaning you can change, add, or remove elements after creation, while a tuple is immutable, so its contents are fixed once it's created. Lists use square brackets [ ], whereas tuples use parentheses ( )."
+      }
+    ],
+    "test-run-1772362165-7": [
+      {
+        "role": "user",
+        "content": "Create a regex to validate a simple email and explain one limitation."
+      },
+      {
+        "role": "assistant",
+        "content": "Regex (simple but usable):\n```\n^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$\n```\n\nOne limitation:  \nIt only allows ASCII letters in the domain part, so internationalized domains like \u201cm\u00fcller.de\u201d (which use punycode or Unicode) will not match."
+      }
+    ],
+    "test-run-1772362165-8": [
+      {
+        "role": "user",
+        "content": "Code generation test: Write a Python function fizzbuzz(n) that returns a list of strings from 1..n with Fizz/Buzz rules, include type hints and docstring only."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nfrom typing import List\n\ndef fizzbuzz(n: int) -> List[str]:\n    \"\"\"\n    Generate a list of strings from 1 to n applying Fizz/Buzz rules.\n\n    Rules:\n    - Multiples of 3 are replaced with \"Fizz\".\n    - Multiples of 5 are replaced with \"Buzz\".\n    - Multiples of both 3 and 5 are replaced with \"FizzBuzz\".\n    - All other numbers are"
+      }
+    ],
+    "test-run-1772362165-9": [
+      {
+        "role": "user",
+        "content": "Given JSON {'a':1,'b':2}, show Python code to add key c=3 and print it."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nimport json\n\ndata = {'a': 1, 'b': 2}\ndata['c'] = 3\nprint(json.dumps(data))\n```"
+      }
+    ],
+    "test-run-1772362165-10": [
+      {
+        "role": "user",
+        "content": "Provide a 4-step plan to troubleshoot a failing HTTP API endpoint."
+      },
+      {
+        "role": "assistant",
+        "content": "4-Step Plan to Troubleshoot a Failing HTTP API Endpoint\n\n1. Confirm the Failure & Gather Context  \n   \u2022 Reproduce the issue with curl/Postman: `curl -v https://api.example.com/v1/users/42`  \n   \u2022 Capture the exact status code, response time, and body.  \n   \u2022 Note the time stamp, caller IP, and any correlation IDs from logs.  \n   \u2022 Check if the failure is intermittent or persistent, and"
+      }
+    ],
+    "codegen-capacity-1772363123-1": [
+      {
+        "role": "user",
+        "content": "Generate a complete Python module with exactly 2 small utility functions and one short usage example. Output only code."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\n\"\"\"\ntiny_utils.py \u2013 two minimal helpers\n\"\"\"\n\nimport datetime\n\ndef is_weekday():\n    \"\"\"Return True if today is a weekday (Mon\u2013Fri).\"\"\"\n    return datetime.datetime.today().weekday() < 5\n\ndef pluralize(word, count):\n    \"\"\"Return the word plus an \u2018s\u2019 if count != 1.\"\"\"\n    return f\"{word}{'s' if count != 1 else ''}\"\n\n# usage example\nif __name__ == \"__main__\":\n    print(\"Today is\", \"a weekday\" if is_weekday() else \"the weekend\")\n    print(\"You have\", 3, pluralize(\"task\", 3), \"to complete\")\n```"
+      }
+    ],
+    "codegen-capacity-1772363123-2": [
+      {
+        "role": "user",
+        "content": "Generate a complete Python module with exactly 5 utility functions for text processing (split_words, word_count, top_words, normalize_whitespace, slugify) and one short main() demo. Output only code."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\n\"\"\"\ntext_utils.py \u2013 lightweight text processing helpers\n\"\"\"\n\nimport re\nfrom collections import Counter\nfrom typing import List, Tuple\n\n\ndef split_words(text: str) -> List[str]:\n    \"\"\"Return a list of words stripped of punctuation, lower-cased.\"\"\"\n    return re.findall(r\"[A-Za-z0-9']+\", text.lower())\n\n\ndef word_count(text: str) -> int:\n    \"\"\"Count the number of words in the given text.\"\"\"\n    return len(split_words(text))\n\n\ndef top_words(text: str, n: int = 3) -> List[Tuple[str, int]]:\n    \"\"\"Return the n most common words as (word, count) tuples.\"\"\"\n    words = split_words(text)\n    return Counter(words).most_common(n)\n\n\ndef normalize_whitespace(text: str) -> str:\n    \"\"\"Collapse multiple whitespace runs into a single space.\"\"\"\n    return re.sub(r\"\\s+\", \" \", text).strip()\n\n\ndef slugify(text: str) -> str:\n    \"\"\"Convert text to a URL-friendly slug.\"\"\"\n    text = text.lower()\n    text = re.sub(r\"[^a-z0-9]+\", \"-\", text)\n    text = re.sub(r\"-+\", \"-\", text)\n    return text.strip(\"-\")\n\n\ndef main() -> None:\n    sample = \"  Hello,   World!  Hello again...\\nThis is a TEST!  \"\n    print(\"Original:\", sample)\n    print(\"Words:\", split_words(sample))\n    print(\"Count:\", word_count(sample))\n    print(\"Top 3:\", top_words(sample))\n    print(\"Normalized:\", normalize_whitespace(sample))\n    print(\"Slug:\", slugify(sample))\n\n\nif __name__ == \"__main__\":\n    main()\n```"
+      }
+    ],
+    "codegen-capacity-1772363123-3": [
+      {
+        "role": "user",
+        "content": "Generate a complete Python script with exactly 8 functions implementing a tiny todo CLI using JSON file persistence. Include a main() entrypoint. Output only code."
+      },
+      {
+        "role": "assistant",
+        "content": "import json\nimport sys\nfrom pathlib import Path\n\nFILE = Path(\"todo.json\")\n\ndef load_tasks():\n    if FILE.exists():\n        with open(FILE) as f:\n            return json.load(f)\n    return []\n\ndef save_tasks(tasks):\n    with open(FILE, \"w\") as f:\n        json.dump(tasks, f, indent=2)\n\ndef add_task(tasks, desc):\n    tasks.append({\"id\": len(tasks) + 1, \"desc\": desc, \"done\": False})\n    save_tasks(tasks)\n\ndef list_tasks(tasks):\n    for t in tasks:\n        mark = \"x\" if t[\"done\"] else \" \"\n        print(f\"{t['id']}. [{mark}] {t['desc']}\")\n\ndef mark_done(tasks, idx):\n    for t in tasks:\n        if t[\"id\"] == idx:\n            t[\"done\"] = True\n            save_tasks(tasks)\n            return\n    print(\"Task not found.\")\n\ndef delete_task(tasks, idx):\n    tasks[:] = [t for t in tasks if t[\"id\"] != idx]\n    save_tasks(tasks)\n\ndef clear_tasks(tasks):\n    tasks.clear()\n    save_tasks(tasks)\n\ndef usage():\n    print(\"Usage: todo <add|list|done|delete|clear> [args...]\")\n\ndef main():\n    tasks = load_tasks()\n    if len(sys.argv) < 2:\n        usage()\n        return\n    cmd = sys.argv[1]\n    if cmd == \"add\" and len(sys.argv) > 2:\n        add_task(tasks, \" \".join(sys.argv[2:]))\n    elif cmd == \"list\":\n        list_tasks(tasks)\n    elif cmd == \"done\" and len(sys.argv) > 2:\n        mark_done(tasks, int(sys.argv[2]))\n    elif cmd == \"delete\" and len(sys.argv) > 2:\n        delete_task(tasks, int(sys.argv[2]))\n    elif cmd == \"clear\":\n        clear_tasks(tasks)\n    else:\n        usage()\n\nif __name__ == \"__main__\":\n    main()"
+      }
+    ],
+    "codegen-capacity-1772363123-4": [
+      {
+        "role": "user",
+        "content": "Generate a complete Python script with exactly 12 functions for a mini notes app (CRUD, search, persistence, CLI). Include if __name__ == '__main__'. Output only code."
+      },
+      {
+        "role": "assistant",
+        "content": "import os\nimport json\nimport sys\nimport re\nfrom typing import List, Dict\n\nDB_FILE = \"notes.json\"\n\ndef load_notes() -> List[Dict]:\n    if not os.path.exists(DB_FILE):\n        return []\n    with open(DB_FILE, \"r\", encoding=\"utf-8\") as f:\n        try:\n            return json.load(f)\n        except json.JSONDecodeError:\n            return []\n\ndef save_notes(notes: List[Dict]) -> None:\n    with open(DB_FILE, \"w\", encoding=\"utf-8\") as f:\n        json.dump(notes, f, indent=2)\n\ndef create_note(title: str, content: str) -> None:\n    notes = load_notes()\n    note = {\"id\": len(notes) + 1, \"title\": title, \"content\": content}\n    notes.append(note)\n    save_notes(notes)\n    print(\"Note created.\")\n\ndef read_notes() -> None:\n    notes = load_notes()\n    if not notes:\n        print(\"No notes found.\")\n        return\n    for note in notes:\n        print(f\"[{note['id']}] {note['title']}\\n{note['content']}\\n\")\n\ndef read_note(note_id: int) -> None:\n    notes = load_notes()\n    for note in notes:\n        if note[\"id\"] == note_id:\n            print(f\"[{note['id']}] {note['title']}\\n{note['content']}\\n\")\n            return\n    print(\"Note not found.\")\n\ndef update_note(note_id: int, title: str, content: str) -> None:\n    notes = load_notes()\n    for note in notes:\n        if note[\"id\"] == note_id:\n            note[\"title\"] = title\n            note[\"content\"] = content\n            save_notes(notes)\n            print(\"Note updated.\")\n            return\n    print(\"Note not found.\")\n\ndef delete_note(note_id: int) -> None:\n    notes = load_notes()\n    for note in notes:\n        if note[\"id\"] == note_id:\n            notes.remove(note)\n            save_notes(notes)\n            print(\"Note deleted.\")\n            return\n    print(\"Note not found.\")\n\ndef search_notes(keyword: str) -> None:\n    notes = load_notes()\n    found = False\n    for note in notes:\n        if keyword.lower() in note[\"title\"].lower() or keyword.lower() in note[\"content\"].lower():\n            print(f\"[{note['"
+      }
+    ],
+    "codegen-capacity-1772363123-5": [
+      {
+        "role": "user",
+        "content": "Generate a complete Python script with exactly 8 functions implementing a tiny todo CLI using JSON file persistence. Include type hints and docstrings. Output only code."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\n#!/usr/bin/env python3\n\"\"\"\nA tiny CLI todo manager that persists tasks in a JSON file.\n\"\"\"\n\nimport json\nimport os\nfrom typing import List, Dict, Optional\n\nJSON_FILE = \"todo.json\"\n\n\ndef load_tasks() -> List[Dict[str, str]]:\n    \"\"\"Load tasks from the JSON file, returning an empty list if the file does not exist.\"\"\"\n    if not os.path.isfile(JSON_FILE):\n        return []\n    with open(JSON_FILE, \"r\", encoding=\"utf-8\") as f:\n        try:\n            return json.load(f)\n        except json.JSONDecodeError:\n            return []\n\n\ndef save_tasks(tasks: List[Dict[str, str]]) -> None:\n    \"\"\"Save the list of tasks to the JSON file.\"\"\"\n    with open(JSON_FILE, \"w\", encoding=\"utf-8\") as f:\n        json.dump(tasks, f, indent=2)\n\n\ndef add_task(description: str) -> None:\n    \"\"\"Add a new task with the given description.\"\"\"\n    tasks = load_tasks()\n    tasks.append({\"description\": description, \"done\": False})\n    save_tasks(tasks)\n    print(\"Task added.\")\n\n\ndef list_tasks() -> None:\n    \"\"\"Print all tasks with their indices and status.\"\"\"\n    tasks = load_tasks()\n    if not tasks:\n        print(\"No tasks.\")\n        return\n    for idx, task in enumerate(tasks):\n        status = \"\u2713\" if task[\"done\"] else \" \"\n        print(f\"{idx}: [{status}] {task['description']}\")\n\n\ndef complete_task(index: int) -> None:\n    \"\"\"Mark the task at the given index as completed.\"\"\"\n    tasks = load_tasks()\n    if 0 <= index < len(tasks):\n        tasks[index][\"done\"] = True\n        save_tasks(tasks)\n        print(\"Task marked as done.\")\n    else:\n        print(\"Invalid task index.\")\n\n\ndef delete_task(index: int) -> None:\n    \"\"\"Delete the task at the given index.\"\"\"\n    tasks = load_tasks()\n    if 0 <= index < len(tasks):\n        del tasks[index]\n        save_tasks(tasks)\n        print(\"Task deleted.\")\n    else:\n        print(\"Invalid task index.\")\n\n\ndef clear_tasks() -> None:\n    \"\"\"Remove all tasks.\"\"\"\n    save_tasks([])\n    print(\"All tasks cleared.\")\n\n\ndef search_tasks(keyword: str) -> None:\n    \"\"\"Print tasks whose description contains the keyword (case-insensitive).\"\"\"\n    tasks = load_tasks()\n    found = [t for t in tasks if keyword.lower() in t[\"description\"].lower()]\n    if not found:\n        print(\"No matching tasks.\")\n        return\n    for idx, task in enumerate(found):\n        status = \"\u2713\" if task[\"done\"] else \" \"\n        print(f\"{idx}: [{status}] {task['description']}\")\n\n\ndef stats() -> None:\n    \"\"\"Print the number of pending and completed tasks.\"\"\"\n    tasks = load_tasks()\n    total = len(tasks)\n    done = sum(1 for t in tasks if t[\"done\"])\n    pending = total - done\n    print(f\"Pending: {pending}, Completed: {done}\")\n\n\ndef usage() -> None:\n    \"\"\"Print usage instructions.\"\"\"\n    print(\n        \"Usage:\\n\"\n        \"  add <description>    Add a new task\\n\"\n        \"  list                 List all tasks\\n\"\n        \"  done <index>         Mark task as done\\n\"\n        \"  delete <index>       Delete task\\n\"\n        \"  clear                Delete all tasks\\n\"\n        \"  search <keyword>     Search tasks\\n\"\n        \"  stats                Show task statistics\\n\"\n        \"  help                 Show this help\"\n    )\n\n\ndef main() -> None:\n    \"\"\"Entry point: parse CLI arguments and dispatch to the appropriate function.\"\"\"\n    import sys\n\n    if len(sys.argv) < 2:\n        usage()\n        return\n\n    cmd = sys.argv[1].lower()\n    if cmd == \"add\" and len(sys.argv) > 2:\n        add_task(\" \".join(sys.argv[2:]))\n    elif cmd == \"list\":\n        list_tasks()\n    elif cmd == \"done\" and len(sys.argv) == 3 and sys.argv[2].isdigit():\n        complete_task(int(sys.argv[2]))\n    elif cmd == \"delete\" and len(sys.argv) == 3 and sys.argv[2].isdigit():\n        delete_task(int(sys.argv[2]))\n    elif cmd == \"clear\":\n        clear_tasks()\n    elif cmd == \"search\" and len(sys.argv) > 2:\n        search_tasks(\" \".join(sys.argv[2:]))\n    elif cmd == \"stats\":\n        stats()\n    elif cmd == \"help\":\n        usage()\n    else:\n        usage()\n        sys.exit(1)\n\n\nif __name__ == \"__main__\":\n    main()\n```"
+      }
+    ],
+    "codegen-capacity-1772363123-6": [
+      {
+        "role": "user",
+        "content": "Generate a complete, runnable FastAPI app in one file with multiple functions: health endpoint, in-memory todo CRUD endpoints, Pydantic models, and uvicorn main block. Keep it compact but complete. Output only code."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\nfrom fastapi import FastAPI, HTTPException\nfrom pydantic import BaseModel\nimport uvicorn\n\napp = FastAPI()\n\n# Pydantic models\nclass TodoCreate(BaseModel):\n    title: str\n    description: str = \"\"\n\nclass TodoUpdate(BaseModel):\n    title: str | None = None\n    description: str | None = None\n    done: bool | None = None\n\nclass Todo(BaseModel):\n    id: int\n    title: str\n    description: str\n    done: bool = False\n\n# In-memory storage\ntodos: dict[int, Todo] = {}\nnext_id = 1\n\n# Health endpoint\n@app.get(\"/health\")\ndef health() -> dict[str, str]:\n    return {\"status\": \"ok\"}\n\n# CRUD endpoints\n@app.post(\"/todos\", response_model=Todo, status_code=201)\ndef create_todo(todo: TodoCreate) -> Todo:\n    global next_id\n    new_todo = Todo(id=next_id, title=todo.title, description=todo.description)\n    todos[next_id] = new_todo\n    next_id += 1\n    return new_todo\n\n@app.get(\"/todos\")\ndef list_todos() -> list[Todo]:\n    return list(todos.values())\n\n@app.get(\"/todos/{todo_id}\")\ndef get_todo(todo_id: int) -> Todo:\n    if todo_id not in todos:\n        raise HTTPException(404, \"Todo not found\")\n    return todos[todo_id]\n\n@app.patch(\"/todos/{todo_id}\", response_model=Todo)\ndef update_todo(todo_id: int, patch: TodoUpdate) -> Todo:\n    if todo_id not in todos:\n        raise HTTPException(404, \"Todo not found\")\n    todo = todos[todo_id]\n    if patch.title is not None:\n        todo.title = patch.title\n    if patch.description is not None:\n        todo.description = patch.description\n    if patch.done is not None:\n        todo.done = patch.done\n    return todo\n\n@app.delete(\"/todos/{todo_id}\", status_code=204)\ndef delete_todo(todo_id: int) -> None:\n    if todo_id not in todos:\n        raise HTTPException(404, \"Todo not found\")\n    del todos[todo_id]\n\n# Run\nif __name__ == \"__main__\":\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)\n```"
+      }
+    ],
+    "codegen-probe-1772364264-1": [
+      {
+        "role": "user",
+        "content": "Generate a complete Python script with exactly 12 functions for a mini notes app (CRUD, search, persistence, CLI). Include if __name__ == '__main__'. Output only code."
+      },
+      {
+        "role": "assistant",
+        "content": "import json\nimport os\nimport sys\nfrom typing import List, Dict\n\nDB_FILE = \"notes.json\"\n\ndef load_notes() -> List[Dict]:\n    if not os.path.exists(DB_FILE):\n        return []\n    with open(DB_FILE, \"r\") as f:\n        try:\n            return json.load(f)\n        except json.JSONDecodeError:\n            return []\n\ndef save_notes(notes: List[Dict]) -> None:\n    with open(DB_FILE, \"w\") as f:\n        json.dump(notes, f, indent=2)\n\ndef create_note() -> None:\n    title = input(\"Title: \").strip()\n    content = input(\"Content: \").strip()\n    notes = load_notes()\n    notes.append({\"id\": len(notes) + 1, \"title\": title, \"content\": content})\n    save_notes(notes)\n    print(\"Note created.\")\n\ndef read_notes() -> None:\n    notes = load_notes()\n    if not notes:\n        print(\"No notes found.\")\n        return\n    for note in notes:\n        print(f\"[{note['id']}] {note['title']}\")\n        print(note[\"content\"])\n        print(\"-\" * 40)\n\ndef update_note() -> None:\n    note_id = int(input(\"Note ID to update: \"))\n    notes = load_notes()\n    for note in notes:\n        if note[\"id\"] == note_id:\n            note[\"title\"] = input(\"New title: \").strip()\n            note[\"content\"] = input(\"New content: \").strip()\n            save_notes(notes)\n            print(\"Note updated.\")\n            return\n    print(\"Note not found.\")\n\ndef delete_note() -> None:\n    note_id = int(input(\"Note ID to delete: \"))\n    notes = load_notes()\n    for note in notes:\n        if note[\"id\"] == note_id:\n            notes.remove(note)\n            save_notes(notes)\n            print(\"Note deleted.\")\n            return\n    print(\"Note not found.\")\n\ndef search_notes() -> None:\n    keyword = input(\"Search keyword: \").strip().lower()\n    notes = load_notes()\n    results = [n for n in notes if keyword in n[\"title\"].lower() or keyword in n[\"content\"].lower()]\n    if not results:\n        print(\"No matching notes.\")\n        return\n    for note in results:\n        print(f\"[{note['id']}] {note['title']}\")\n        print(note[\"content\"])\n        print(\"-\" * 40)\n\ndef show"
+      }
+    ],
+    "codegen-probe-1772364264-2": [
+      {
+        "role": "user",
+        "content": "Generate a complete Python script with exactly 20 small utility functions across strings, files, datetime, and validation, plus a main() demonstration. Output only code."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\n#!/usr/bin/env python3\n\"\"\"\ntiny_utils.py \u2013 20 micro-utilities for strings, files, datetime, and validation\n\"\"\"\n\nimport os\nimport re\nimport datetime\nimport hashlib\nimport pathlib\nimport random\nimport string\nimport json\nimport csv\nimport tempfile\n\n# ---------- STRING UTILITIES ----------\ndef reverse_string(s: str) -> str:\n    return s[::-1]\n\ndef slugify(text: str) -> str:\n    return re.sub(r'[^0-9a-zA-Z]+', '-', text).strip('-').lower()\n\ndef random_alphanum(length: int = 8) -> str:\n    return ''.join(random.choices(string.ascii_letters + string.digits, k=length))\n\ndef truncate_with_ellipsis(text: str, width: int = 20) -> str:\n    return (text[:width-3] + '...') if len(text) > width else text\n\ndef count_words(text: str) -> int:\n    return len(text.split())\n\n# ---------- FILE UTILITIES ----------\ndef read_small_file(path: str) -> str:\n    with open(path, encoding='utf-8') as f:\n        return f.read()\n\ndef write_small_file(path: str, content: str) -> None:\n    with open(path, 'w', encoding='utf-8') as f:\n        f.write(content)\n\ndef file_exists(path: str) -> bool:\n    return os.path.isfile(path)\n\ndef file_sha256(path: str) -> str:\n    h = hashlib.sha256()\n    with open(path, 'rb') as f:\n        for chunk in iter(lambda: f.read(4096), b''):\n            h.update(chunk)\n    return h.hexdigest()\n\ndef ensure_folder(path: str) -> None:\n    os.makedirs(path, exist_ok=True)\n\n# ---------- DATETIME UTILITIES ----------\ndef iso_now() -> str:\n    return datetime.datetime.utcnow().isoformat() + 'Z'\n\ndef days_ago(days: int) -> datetime.datetime:\n    return datetime.datetime.utcnow() - datetime.timedelta(days=days)\n\ndef seconds_between(d1: datetime.datetime, d2: datetime.datetime) -> float:\n    return abs((d1 - d2).total_seconds())\n\ndef parse_iso(ts: str) -> datetime.datetime:\n    return datetime.datetime.fromisoformat(ts.replace('Z', '+00:00'))\n\ndef midnight_today() -> datetime.datetime:\n    return datetime.datetime.utcnow().replace(hour=0, minute=0, second=0, microsecond=0)\n\n# ---------- VALIDATION UTILITIES ----------\ndef is_email(s: str) -> bool:\n    return bool(re.fullmatch(r'[^@]+@[^@]+\\.[^@]+', s))\n\ndef is_url(s: str) -> bool:\n    return bool(re.fullmatch(r'https?://[^\\s/]+\\.[^\\s]+', s))\n\ndef is_json(s: str) -> bool:\n    try:\n        json.loads(s)\n        return True\n    except ValueError:\n        return False\n\ndef is_positive_int(s: str) -> bool:\n    return s.isdigit() and int(s) > 0\n\ndef is_hex_color(s: str) -> bool:\n    return bool(re.fullmatch(r'^#([0-9a-fA-F]{6}|[0-9a-fA-F]{3})$', s))\n\n# ---------- EXTRA UTILITIES ----------\ndef temp_path(suffix: str = '.tmp') -> str:\n    return tempfile.mktemp(suffix)\n\ndef lines_in_file(path: str) -> int:\n    return sum(1 for _ in open(path, encoding='utf-8'))\n\ndef head_lines(path: str, n: int = 5) -> list[str]:\n    with open(path, encoding='utf-8') as f:\n        return [next(f).rstrip() for _ in range(n)]\n\ndef tail_lines(path: str, n: int = 5) -> list[str]:\n    with open(path, encoding='utf-8') as f:\n        return [line.rstrip() for line in f][-n:]\n\ndef csv_to_json(csv_path: str) -> str:\n    with open(csv_path, encoding='utf-8') as f:\n        reader = csv.DictReader(f)\n        return json.dumps(list(reader), indent=2)\n\ndef merge_files(out_path: str, *paths: str) -> None:\n    with open(out_path, 'wb') as out:\n        for p in paths:\n            with open(p, 'rb') as src:\n                out.write(src.read())\n\ndef random_line(path: str) -> str:\n    lines = open(path, encoding='utf-8').read().splitlines()\n    return random.choice(lines) if lines else ''\n\ndef file_age_days(path: str) -> float:\n    mtime = os.path.getmtime(path)\n    return (datetime.datetime.utcnow() - datetime.datetime.fromtimestamp(mtime))."
+      }
+    ],
+    "codegen-probe-1772364264-3": [
+      {
+        "role": "user",
+        "content": "Generate a complete runnable FastAPI app in one file with multiple functions: health, config, in-memory todo CRUD, basic pagination, and uvicorn main block. Keep code clean and executable. Output only code."
+      },
+      {
+        "role": "assistant",
+        "content": "from typing import List, Optional\nfrom fastapi import FastAPI, HTTPException, Query\nfrom pydantic import BaseModel, Field\nimport uvicorn\n\n# ---------- Models ----------\nclass TodoCreate(BaseModel):\n    title: str = Field(..., min_length=1)\n    description: Optional[str] = None\n    done: bool = False\n\nclass TodoUpdate(BaseModel):\n    title: Optional[str] = Field(None, min_length=1)\n    description: Optional[str] = None\n    done: Optional[bool] = None\n\nclass TodoOut(BaseModel):\n    id: int\n    title: str\n    description: Optional[str]\n    done: bool\n\n# ---------- App ----------\napp = FastAPI(title=\"Todo API\", version=\"1.0.0\")\n\n# ---------- In-memory storage ----------\ntodos: List[TodoOut] = []\nnext_id: int = 1\n\n# ---------- Health ----------\n@app.get(\"/health\")\ndef health():\n    return {\"status\": \"ok\"}\n\n# ---------- Config ----------\n@app.get(\"/config\")\ndef config():\n    return {\"app_name\": app.title, \"version\": app.version}\n\n# ---------- CRUD ----------\n@app.post(\"/todos\", response_model=TodoOut, status_code=201)\ndef create_todo(todo: TodoCreate):\n    global next_id\n    new_todo = TodoOut(\n        id=next_id,\n        title=todo.title,\n        description=todo.description,\n        done=todo.done,\n    )\n    todos.append(new_todo)\n    next_id += 1\n    return new_todo\n\n@app.get(\"/todos\", response_model=List[TodoOut])\ndef list_todos(\n    skip: int = Query(0, ge=0),\n    limit: int = Query(10, ge=1, le=100),\n):\n    return todos[skip : skip + limit]\n\n@app.get(\"/todos/{todo_id}\", response_model=TodoOut)\ndef get_todo(todo_id: int):\n    for t in todos:\n        if t.id == todo_id:\n            return t\n    raise HTTPException(status_code=404, detail=\"Todo not found\")\n\n@app.put(\"/todos/{todo_id}\", response_model=TodoOut)\ndef update_todo(todo_id: int, payload: TodoUpdate):\n    for t in todos:\n        if t.id == todo_id:\n            if payload.title is not None:\n                t.title = payload.title\n            if payload.description is not None:\n                t.description = payload.description\n            if payload.done is not None:\n                t.done = payload.done\n            return t\n    raise HTTPException(status_code=404, detail=\"Todo not found\")\n\n@app.delete(\"/todos/{todo_id}\", status_code=204)\ndef delete_todo(todo_id: int):\n    for idx, t in enumerate(todos):\n        if t.id == todo_id:\n            del todos[idx]\n            return\n    raise HTTPException(status_code=404, detail=\"Todo not found\")\n\n# ---------- Run ----------\nif __name__ == \"__main__\":\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)"
+      }
+    ]
+  }
+}

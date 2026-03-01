@@ -1,0 +1,50 @@
+{
+  "timestamp": 1772364264,
+  "cases": [
+    {
+      "id": "f12_mt512",
+      "ok": true,
+      "latency_ms": 195714,
+      "max_tokens": 512,
+      "chars": 2041,
+      "functions": 7,
+      "completeness": {
+        "ends_with_newline": false,
+        "code_fence_balanced": true,
+        "ends_with_colon": false,
+        "tail": "].lower()]\n    if not results:\n        print(\"No matching notes.\")\n        return\n    for note in results:\n        print(f\"[{note['id']}] {note['title']}\")\n        print(note[\"content\"])\n        print(\"-\" * 40)\n\ndef show"
+      },
+      "head": "import json\nimport os\nimport sys\nfrom typing import List, Dict\n\nDB_FILE = \"notes.json\"\n\ndef load_notes() -> List[Dict]:\n    if not os.path.exists(DB_FILE):\n        return []\n    with open(DB_FILE, \"r\") as f:\n        try:\n            return json.load(f)\n        except json.JSONDec"
+    },
+    {
+      "id": "f20_mt1024",
+      "ok": true,
+      "latency_ms": 395169,
+      "max_tokens": 1024,
+      "chars": 3712,
+      "functions": 28,
+      "completeness": {
+        "ends_with_newline": false,
+        "code_fence_balanced": false,
+        "ends_with_colon": false,
+        "tail": ").splitlines()\n    return random.choice(lines) if lines else ''\n\ndef file_age_days(path: str) -> float:\n    mtime = os.path.getmtime(path)\n    return (datetime.datetime.utcnow() - datetime.datetime.fromtimestamp(mtime))."
+      },
+      "head": "```python\n#!/usr/bin/env python3\n\"\"\"\ntiny_utils.py – 20 micro-utilities for strings, files, datetime, and validation\n\"\"\"\n\nimport os\nimport re\nimport datetime\nimport hashlib\nimport pathlib\nimport random\nimport string\nimport json\nimport csv\nimport tempfile\n\n# ---------- STRING UTIL"
+    },
+    {
+      "id": "app_mt2048",
+      "ok": true,
+      "latency_ms": 246661,
+      "max_tokens": 2048,
+      "chars": 2544,
+      "functions": 7,
+      "completeness": {
+        "ends_with_newline": false,
+        "code_fence_balanced": true,
+        "ends_with_colon": false,
+        "tail": "_id:\n            del todos[idx]\n            return\n    raise HTTPException(status_code=404, detail=\"Todo not found\")\n\n# ---------- Run ----------\nif __name__ == \"__main__\":\n    uvicorn.run(app, host=\"0.0.0.0\", port=8000)"
+      },
+      "head": "from typing import List, Optional\nfrom fastapi import FastAPI, HTTPException, Query\nfrom pydantic import BaseModel, Field\nimport uvicorn\n\n# ---------- Models ----------\nclass TodoCreate(BaseModel):\n    title: str = Field(..., min_length=1)\n    description: Optional[str] = None\n  "
+    }
+  ]
+}
